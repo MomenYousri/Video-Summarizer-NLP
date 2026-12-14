@@ -219,7 +219,7 @@ The summarizer was trained on news articles (XL-Sum), so summaries of conversati
 
 ## 🙏 Acknowledgements
 
-- **Hindawi TIPS** training program
+- **TIPS Hindawi** training program
 - [OpenAI Whisper](https://github.com/openai/whisper) and [faster-whisper](https://github.com/SYSTRAN/faster-whisper)
 - [Hugging Face](https://huggingface.co/) and the [XL-Sum](https://github.com/csebuetnlp/xl-sum) authors
 
@@ -229,10 +229,10 @@ The summarizer was trained on news articles (XL-Sum), so summaries of conversati
 
 ### 👤 Author
 
-**Your Name**
+**MomenYousri**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/your-username)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/momenyousrix)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MomenYousri)
 
 ⭐ *If you found this useful, consider giving the repo a star!*
 

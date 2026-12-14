@@ -15,7 +15,7 @@
 ![Whisper](https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
 
-<sub>Built during <b>Lab 1</b> of the <b>Hindawi TIPS</b> training program</sub>
+<sub>Built during <b>Lab 1</b> of the <b>TIPS Hindawi</b> training program</sub>
 
 </div>
 

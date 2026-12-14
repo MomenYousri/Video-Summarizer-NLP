@@ -1,4 +1,4 @@
-# Video-Summarizer-NLP
+
 <div align="center">
 
 # 🎬 Video Summarizer
